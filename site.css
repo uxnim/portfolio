@@ -461,8 +461,14 @@ h1,h2,h3{word-break:keep-all;overflow-wrap:break-word}.project-top{font-size:12p
   }
 }
 
+#experience .experience-list {
+  display: grid;
+  grid-auto-rows: 1fr;
+}
+
 #experience .experience-list article {
   position: relative;
+  padding-block-start: 30px;
 }
 
 #experience .experience-list article > div {
